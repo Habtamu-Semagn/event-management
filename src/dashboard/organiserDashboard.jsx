@@ -24,7 +24,7 @@ export default function OrganiserDashboard() {
           </CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="text-2xl font-bold">42</div>
+          <div className="text-2xl font-bold">100</div>
           <p className="text-xs text-muted-foreground">+2 from last month</p>
         </CardContent>
       </Card>
@@ -33,7 +33,7 @@ export default function OrganiserDashboard() {
           <CardTitle className="text-sm font-medium">Status</CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="text-2xl font-bold">42</div>
+          <div className="text-2xl font-bold">good</div>
           <p className="text-xs text-muted-foreground">+2 from last month</p>
         </CardContent>
       </Card>

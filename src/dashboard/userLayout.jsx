@@ -1,17 +1,8 @@
-import { useState } from "react";
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "../components/ui/card";
 import {
   SidebarInset,
   SidebarProvider,
   SidebarTrigger,
 } from "../components/ui/sidebar";
-import { Textarea } from "../components/ui/textarea";
-
 import { AppSidebar } from "./appSidebar";
 import { Outlet } from "react-router-dom";
 

@@ -1,20 +1,18 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
-import { Button } from "./components/ui/button";
 import UserLayout from "./dashboard/userLayout";
 import { Route, Routes } from "react-router-dom";
 import OrganiserDashboard from "./dashboard/organiserDashboard";
 import CreateEvent from "./dashboard/createEvent";
 import { EventManagement } from "./dashboard/eventmanagement";
+import HomePage from "./pages/homePage";
+import Login from "./pages/login";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/login" element={<Login />} />
         <Route element={<UserLayout />}>
           <Route path="/dashboard" element={<OrganiserDashboard />} />
           <Route path="/dashboard/create-event" element={<CreateEvent />} />

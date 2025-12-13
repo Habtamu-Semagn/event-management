@@ -37,21 +37,17 @@ export function EventManagement() {
                   className="w-full p-2 border rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                 >
                   <option value="free">Free</option>
-                  <option value="vip">VIP</option>
-                  <option value="regular">Regular</option>
+                  <option value="paid">Paid</option>
                 </select>
               </div>
-
-              {isFree && (
-                <div className="w-full sm:w-2/3">
-                  {/* Your other form inputs */}
-                </div>
-              )}
             </div>
           </div>
           {isFree || (
             <div>
-              Pricing: <input type="text" />
+              Regular: <input type="text" />
+              <br />
+              <br />
+              VIP: <input type="text" />
             </div>
           )}
         </CardContent>

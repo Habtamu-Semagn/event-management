@@ -38,8 +38,7 @@ export default function CreateEvent() {
                   className="w-full p-2 border rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
                 >
                   <option value="free">Free</option>
-                  <option value="vip">VIP</option>
-                  <option value="regular">Regular</option>
+                  <option value="paid">Paid</option>
                 </select>
               </div>
 
@@ -52,7 +51,10 @@ export default function CreateEvent() {
           </div>
           {isFree || (
             <div>
-              Pricing: <input type="text" />
+              Regular: <input type="text" />
+              <br />
+              <br />
+              VIP: <input type="text" />
             </div>
           )}
         </CardContent>
