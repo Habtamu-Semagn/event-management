@@ -2,11 +2,11 @@ import {
   SidebarInset,
   SidebarProvider,
   SidebarTrigger,
-} from "../components/ui/sidebar";
+} from "../../components/ui/sidebar";
 import { AppSidebar } from "./appSidebar";
 import { Outlet } from "react-router-dom";
 
-export default function UserLayout() {
+export default function OrganiserLayout() {
   return (
     <SidebarProvider>
       <AppSidebar />

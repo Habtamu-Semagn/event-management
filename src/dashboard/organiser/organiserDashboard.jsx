@@ -3,7 +3,7 @@ import {
   CardContent,
   CardHeader,
   CardTitle,
-} from "../components/ui/card";
+} from "../../components/ui/card";
 export default function OrganiserDashboard() {
   return (
     <div className="grid grid-cols-4">

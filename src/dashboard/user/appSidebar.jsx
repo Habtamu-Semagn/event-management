@@ -3,6 +3,9 @@ import {
   CalendarPlus,
   LayoutDashboard,
   UserCog,
+  Info,
+  Ticket,
+  UserCog2,
 } from "lucide-react";
 import {
   Sidebar,
@@ -14,22 +17,27 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   SidebarRail,
-} from "../components/ui/sidebar";
+} from "../../components/ui/sidebar";
 import { Separator } from "@radix-ui/react-select";
 import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 
 const navItem = [
-  { title: "Dashboard", icon: <LayoutDashboard />, url: "/dashboard" },
+  { title: "Dashboard", icon: <LayoutDashboard />, url: "/dashboard/user" },
   {
-    title: "Create Event",
+    title: "Discover Events",
     icon: <CalendarPlus />,
-    url: "/dashboard/create-event",
+    url: "/dashboard/user/discover-events",
   },
   {
-    title: "Event Management",
-    icon: <CalendarDays />,
-    url: "/dashboard/eventmanagement",
+    title: "Event Details",
+    icon: <Info />,
+    url: "/dashboard/user/event-details",
+  },
+  {
+    title: "My Tickets",
+    icon: <Ticket />,
+    url: "/dashboard/user/my-tickets",
   },
 ];
 
@@ -40,8 +48,8 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarHeader>
         <div className="flex gap-3 py-3 justify-center items-center">
-          <UserCog />
-          Organiser
+          <UserCog2 />
+          User
         </div>
         <Separator />
         {/* <SearchForm /> */}

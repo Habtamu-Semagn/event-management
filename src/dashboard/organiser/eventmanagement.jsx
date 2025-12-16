@@ -3,20 +3,19 @@ import {
   CardContent,
   CardHeader,
   CardTitle,
-} from "../components/ui/card";
-import { Textarea } from "../components/ui/textarea";
-import { Button } from "../components/ui/button";
+} from "../../components/ui/card";
+import { Textarea } from "../../components/ui/textarea";
+import { Button } from "../../components/ui/button";
 import { useState } from "react";
-
-export default function CreateEvent() {
+export function EventManagement() {
   const [isFree, setIsFree] = useState("");
-
+  const [editClicked, setEditClicked] = useState(false);
   const handleTicketChange = (event) => {
     const value = event.target.value;
     setIsFree(value === "free" || value === "");
   };
   return (
-    <>
+    <div>
       <Card className="flex text-start ">
         <CardHeader>
           <Textarea placeholder="enter the  event title here." />
@@ -41,12 +40,6 @@ export default function CreateEvent() {
                   <option value="paid">Paid</option>
                 </select>
               </div>
-
-              {isFree && (
-                <div className="w-full sm:w-2/3">
-                  {/* Your other form inputs */}
-                </div>
-              )}
             </div>
           </div>
           {isFree || (
@@ -58,8 +51,16 @@ export default function CreateEvent() {
             </div>
           )}
         </CardContent>
-        <Button className="m-5 cursor-pointer">Submit</Button>
+        <div className="flex">
+          <Button
+            className="m-5 cursor-pointer w-40"
+            onClick={() => setEditClicked(true)}
+          >
+            {editClicked ? "Save Changes" : "Edit"}
+          </Button>
+          <Button className="m-5 cursor-pointer w-40">Delete</Button>
+        </div>
       </Card>
-    </>
+    </div>
   );
 }
